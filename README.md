@@ -2,7 +2,7 @@
 
 A dark, cinematic jewellery storefront built with plain HTML, CSS and JavaScript. No frameworks, no build step.
 
-**Live site:** [overthemoonjewellery.netlify.app](https://overthemoonjewellery.netlify.app)
+**Live site:** [overthemoonjewellery.netlify.app](https://over-the-moonjewellery.netlify.app/)
 
 Made by **Animish (ShadowDayzOffSec)**
 
